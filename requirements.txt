@@ -1,0 +1,18 @@
+flask
+flask-cors
+flask-sqlalchemy
+flask-jwt-extended
+PyPDF2
+transformers
+torch
+flask-mail
+sentencepiece
+tensorflow  
+google-genai
+
+
+# python -m venv venv
+# venv\Scripts\activate
+# pip install -r requirements.txt
+# pip install google-genai
+# python app.py
